@@ -21,3 +21,6 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts
       - run: node --check scripts/verify-live.mjs
+      - run: node --check scripts/record-transactions.mjs
+      - name: Read-only deployed source and finalized workflow verification
+        run: npm run verify

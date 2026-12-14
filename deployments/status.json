@@ -1,10 +1,17 @@
 {
   "version": "booking-condition.v1",
-  "state": "local-tested-not-deployed",
-  "address": null,
-  "chain_id": null,
-  "source_matched": false,
-  "workflow_verified": false,
+  "state": "finalized-bilateral-challenge-workflow-verified",
+  "address": "0x8cefe529943BDAb0e94c4020C5b28Da5D8EfDA70",
+  "chain_id": 61999,
+  "source_matched": true,
+  "source_sha256": "2ac2ef5cd780ecca2e6bfa7fc78f75a28307dd396229f9456db0782aa8ab24c9",
+  "direct_tests": 53,
+  "ci": "https://github.com/klopp78/bookingconditionreceipt-genlayer/actions/runs/49193527764",
+  "workflow_verified": true,
+  "booking_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+  "successful_transactions": 9,
+  "rejected_duplicate_confirmations": 2,
+  "actual_test_fee_wei": "884746750000000",
   "portal_submitted": false,
-  "limitation": "No live deployment or transactions yet. Local official Direct Mode uses mocked web/model hosts."
+  "limitation": "Finalized synthetic two-wallet workflow, not real hotel or organic usage. No payment, refund or verified hotel identity. Direct Mode uses mocked hosts. AST lint passed; semantic lint blocked because the published SDK artifact lacks the pinned runner file."
 }

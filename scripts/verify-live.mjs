@@ -63,6 +63,8 @@ assert.equal(booking.challenge.receipt_id,booking.receipt_ids[0]);
 assert.equal(booking.state,'finalized');
 assert.ok(booking.closed_at>=booking.challenge_until);
 const transactions=[];
+assert.equal(manifest.transactions.length,9,'Expected nine successful deployment/workflow transactions');
+assert.equal(new Set(manifest.transactions.map(t=>t.hash)).size,9,'Duplicate workflow transaction');
 for(const entry of manifest.transactions){
   await pause();
   const tx=await client.waitForTransactionReceipt({hash:entry.hash,waitUntil:'finalized',fullTransaction:true,retries:4,interval:5000});
@@ -87,6 +89,8 @@ for(const entry of manifest.transactions){
   }
   transactions.push({hash:entry.hash,method:entry.method,sender:tx.from_address,fees:tx.fees,status:tx.statusName,execution:tx.txExecutionResultName});
 }
-const proof={checked_at:new Date().toISOString(),...manifest,source_matched:true,source_sha256:sha(local),source_normalization:'CRLF to LF, trimEnd',booking,receipts,transactions,limitation:'Synthetic consenting test wallets and public fictional fixtures. Not real hotel identity, occupancy, truth, refund, payment or organic usage.'};
+const spent=[...transactions,...(manifest.rejected_transactions||[])].reduce((n,t)=>n+BigInt(t.fees.consumed.executionConsumed)+BigInt(t.fees.consumed.messageFeesConsumed),0n);
+assert.ok(spent<=10000000000000000n,'Actual test fees exceed authorized 0.01 GEN');
+const proof={checked_at:new Date().toISOString(),...manifest,workflow_verified:true,source_matched:true,source_sha256:sha(local),source_normalization:'CRLF to LF, trimEnd',actual_test_fee_wei:spent.toString(),booking,receipts,transactions,limitation:'Synthetic consenting test wallets and public fictional fixtures. Not real hotel identity, occupancy, truth, refund, payment or organic usage.'};
 await writeFile(new URL('deployments/live-proof.json',root),JSON.stringify(proof,(_,v)=>typeof v==='bigint'?v.toString():v,2)+'\n');
 console.log('Verified deployed source, bilateral consent, exact commitments, challenge history and finalized workflow.');

@@ -1,0 +1,212 @@
+{
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "address": "0x8cefe529943BDAb0e94c4020C5b28Da5D8EfDA70",
+  "booking_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+  "fixture_commit": "03f9f4da17e47046b67094cc9e1760ad99b63259",
+  "transactions": [
+    {
+      "method": "deploy",
+      "hash": "0x9d57c701bb5d5c82bee9c787b32577308862f5cb0d5d63c7a492bb6770486042"
+    },
+    {
+      "method": "accept_booking",
+      "hash": "0x9411d7a5f8660f06cf229eb6a144c081df3428ca2fb6a362a45d804550e68732",
+      "sender": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "returned_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+    },
+    {
+      "method": "submit_evidence",
+      "hash": "0x40934d52584d4c8c557ab22a663a09683933ea9c11e67da82de6632046ffe20c",
+      "sender": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "https://raw.githubusercontent.com/klopp78/bookingconditionreceipt-genlayer/03f9f4da17e47046b67094cc9e1760ad99b63259/examples/counterparty-report.txt",
+        "b29430a5e0eee4c0e3e28b83b782e16908e8fa7b01382beef9da6afdd93b0ae8"
+      ],
+      "returned_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+    },
+    {
+      "method": "submit_evidence",
+      "hash": "0x885cff9cbdbe5a9d92220a2603377ae0cf1995ae3c3c917e7b349060671b20e5",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "https://raw.githubusercontent.com/klopp78/bookingconditionreceipt-genlayer/03f9f4da17e47046b67094cc9e1760ad99b63259/examples/guest-report.txt",
+        "6bcee4eab41139a4db8042234f35c4aa8b76d4ee7d474c5d26ea399fced18af8"
+      ],
+      "returned_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+    },
+    {
+      "method": "assess_conditions",
+      "hash": "0x8838095ea437e0a2b893970ebf8eae2237523aa6cff4d37f10751e2e7d43a111",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "returned_id": "bcr_30e21830a4c249587d9330f0bc21b3178469792ed29ac186ee253cd97abae67d"
+    },
+    {
+      "method": "propose_booking",
+      "hash": "0x8bd70ea644bb792cc5d42e000a4b0441f0c7439224900a25a84427f5c2ec17cc",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+        "{\"reference\":\"DEMO-17\",\"property\":\"Synthetic Cedar Hotel\",\"room_type\":\"Twin room\",\"check_in\":\"2026-12-20\",\"check_out\":\"2026-12-22\",\"conditions\":[{\"id\":\"beds\",\"kind\":\"hard\",\"promise_quote\":\"Two separate beds.\",\"criterion\":\"The exact DEMO-17 Twin room must have two separate beds. A sofa is not an allowed substitute.\"},{\"id\":\"floor\",\"kind\":\"soft\",\"promise_quote\":\"Upper floor preferred.\",\"criterion\":\"An upper-floor room is preferred but is not a hard booking requirement.\"}]}",
+        "https://raw.githubusercontent.com/klopp78/bookingconditionreceipt-genlayer/03f9f4da17e47046b67094cc9e1760ad99b63259/examples/baseline.txt",
+        "54fd5bdc8f5cbaf813462fa3a737ef50e7884032e0a0f8cb573b7c6b14caf7df",
+        1797299257,
+        1797385657,
+        1797472057,
+        180
+      ],
+      "returned_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+    },
+    {
+      "method": "challenge_conditions",
+      "hash": "0x07133e16804bbc1e02eb9e0d4c30651ce88800950e11d4aecadf4a596cac5050",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "bcr_30e21830a4c249587d9330f0bc21b3178469792ed29ac186ee253cd97abae67d",
+        "The correction identifies the exact booked room; reassess the hard two-bed promise against all exhibits. Earlier reports describe another room.",
+        "https://raw.githubusercontent.com/klopp78/bookingconditionreceipt-genlayer/03f9f4da17e47046b67094cc9e1760ad99b63259/examples/counterevidence.txt",
+        "76f4a4fc71d0b4a21e1ed34629affde5e3e4ba346c59398fa05712b9220e248e"
+      ],
+      "returned_id": "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+    },
+    {
+      "method": "assess_conditions",
+      "hash": "0xd34cbf5a37da0669b355c3d5104a9b8b6dbcf95c49666f22ec8cfa418a43455f",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "returned_id": "bcr_9be575d248cfd0c121ec7a501b3edf687a658c1efe0af1ce60d6386b4518ca82"
+    },
+    {
+      "method": "finalize_booking",
+      "hash": "0x43914674cc8ca5b97c6180bd117697c8e1dad37566cc3d73af85611e3fa22d3a",
+      "sender": "0x1cA1256C6B1ac85dfCeFEf6FE3Fa2bAE996ec271",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "returned_id": "bcr_9be575d248cfd0c121ec7a501b3edf687a658c1efe0af1ce60d6386b4518ca82"
+    }
+  ],
+  "workflow_verified": true,
+  "rejected_transactions": [
+    {
+      "method": "accept_booking",
+      "hash": "0x5d5f96105e58f057f914e53ad118ef933f8b4dbdb5c0658475770ef6d1329f55",
+      "sender": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "execution": "ERROR",
+      "result": {
+        "raw": "AmV4aXRfY29kZSAx",
+        "status": "contract_error",
+        "payload": "exit_code 1"
+      },
+      "fees": {
+        "deposit": "100000000000010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "25000000000000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78628000000000",
+          "storageFeeUsed": "0",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "4",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "4",
+              "maxValidatorTimeunits": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "accept_booking",
+      "hash": "0x4a94a9b08640137bd8c10b0fdf55687bf889fe12aef0c452920f23682ed3701e",
+      "sender": "0xE22D4Dc6865BD451411479D3A146EAFBd87D156B",
+      "args": [
+        "bkg_c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1",
+        "c2e4ee5b5729f956c6efcaecc3eeb4ea70b950b08625f175e6548b737e59f4c1"
+      ],
+      "execution": "ERROR",
+      "result": {
+        "raw": "AmV4aXRfY29kZSAx",
+        "status": "contract_error",
+        "payload": "exit_code 1"
+      },
+      "fees": {
+        "deposit": "100000000000010352",
+        "userValue": "0",
+        "distribution": {
+          "leaderTimeunitsAllocation": "100",
+          "validatorTimeunitsAllocation": "200",
+          "appealRounds": "0",
+          "executionBudgetPerRound": "25000000000000000",
+          "totalMessageFees": "0",
+          "rotations": [
+            "3"
+          ],
+          "maxPriceGenPerTimeUnit": "2",
+          "storageFeeMaxGasPrice": "300000000",
+          "receiptFeeMaxGasPrice": "300000000"
+        },
+        "locked": {
+          "genPerTimeUnit": "1",
+          "storageUnitPrice": "250000000",
+          "receiptGasPrice": "250000000"
+        },
+        "consumed": {
+          "executionConsumed": "78628000000000",
+          "storageFeeUsed": "0",
+          "messageFeesConsumed": "0",
+          "messageFeesBudgetTotal": "0",
+          "leaderTimeunitsUsed": "1",
+          "validatorTimeunitsUsed": "3",
+          "perRound": [
+            {
+              "round": 0,
+              "consensusRound": "Accepted",
+              "leaderTimeunits": "1",
+              "validatorTimeunits": "3",
+              "maxValidatorTimeunits": "1"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
