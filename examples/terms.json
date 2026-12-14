@@ -1,0 +1,21 @@
+{
+  "reference": "DEMO-17",
+  "property": "Synthetic Cedar Hotel",
+  "room_type": "Twin room",
+  "check_in": "2026-12-20",
+  "check_out": "2026-12-22",
+  "conditions": [
+    {
+      "id": "beds",
+      "kind": "hard",
+      "promise_quote": "Two separate beds.",
+      "criterion": "The exact DEMO-17 Twin room must have two separate beds. A sofa is not an allowed substitute."
+    },
+    {
+      "id": "floor",
+      "kind": "soft",
+      "promise_quote": "Upper floor preferred.",
+      "criterion": "An upper-floor room is preferred but is not a hard booking requirement."
+    }
+  ]
+}

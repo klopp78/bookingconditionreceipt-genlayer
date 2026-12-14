@@ -1,0 +1,7 @@
+{
+  "name": "bookingconditionreceipt-genlayer",
+  "private": true,
+  "type": "module",
+  "scripts": {"verify": "node scripts/verify-live.mjs"},
+  "dependencies": {"genlayer-js": "2.0.0"}
+}

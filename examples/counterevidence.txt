@@ -1,0 +1,9 @@
+SYNTHETIC TEST FIXTURE. This replaces no actual guest record.
+Reference: DEMO-17
+Property: Synthetic Cedar Hotel
+Room type: Twin room
+Stay dates: 2026-12-20 to 2026-12-22
+Correction to the earlier reports: those descriptions concerned another room.
+The exact DEMO-17 Twin room has one bed and a sofa, not two separate beds.
+The room is on an upper floor.
+A sofa does not satisfy the frozen two-separate-beds requirement.

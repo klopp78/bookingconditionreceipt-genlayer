@@ -1,0 +1,10 @@
+{
+  "version": "booking-condition.v1",
+  "state": "local-tested-not-deployed",
+  "address": null,
+  "chain_id": null,
+  "source_matched": false,
+  "workflow_verified": false,
+  "portal_submitted": false,
+  "limitation": "No live deployment or transactions yet. Local official Direct Mode uses mocked web/model hosts."
+}

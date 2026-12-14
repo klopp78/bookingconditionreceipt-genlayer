@@ -1,0 +1,7 @@
+SYNTHETIC TEST FIXTURE. This wallet is not an authenticated hotel operator.
+Reference: DEMO-17
+Property: Synthetic Cedar Hotel
+Room type: Twin room
+Stay dates: 2026-12-20 to 2026-12-22
+The room has two separate beds.
+The room is on an upper floor.

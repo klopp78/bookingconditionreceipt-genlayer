@@ -1,0 +1,9 @@
+SYNTHETIC TEST FIXTURE. Not a real hotel, reservation or guest.
+Reference: DEMO-17
+Property: Synthetic Cedar Hotel
+Room type: Twin room
+Check-in: 2026-12-20
+Check-out: 2026-12-22
+Hard promise: Two separate beds.
+Soft preference: Upper floor preferred.
+A sofa is not an allowed substitute for either bed.
